@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 
-const BACKEND_WS = import.meta.env.VITE_BACKEND_WS || 'ws://localhost:3001/ws';
+const BACKEND_WS = import.meta.env.VITE_BACKEND_WS || 'wss://vaski-projekti.onrender.com/ws';
 
 // --------------------------------------------------
 // Apufunktiot
